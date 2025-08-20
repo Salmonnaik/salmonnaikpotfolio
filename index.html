@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salmon Naik Boda - Full Stack Developer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500;600&family=Space+Grotesk:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+
+<body class="dark">
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader"></div>
+        <div class="loading-text">Loading Portfolio...</div>
+    </div>
+
+    <!-- Coming Soon Modal -->
+    <div class="modal" id="comingSoonModal">
+        <div class="modal-content">
+            <h3>🚀 Coming Soon!</h3>
+            <p>This service page is currently under development. Stay tuned for exciting updates!</p>
+            <button class="close-modal" onclick="closeModal()">Got it!</button>
+        </div>
+    </div>
+
+    <nav>
+        <div class="nav-container">
+            <a href="#home" class="logo" onclick="scrollToHome()">SNB</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="mobile-menu" id="mobileMenu">
+                <i class="fas fa-bars"></i>
+            </button>
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-background"></div>
+            <div class="particles">
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+            </div>
+
+            <div class="hero-content">
+                <h1>Salmon Naik Boda</h1>
+                <div class="typing-container">
+                    <span class="typing-text" id="typingText"></span>
+                </div>
+                <p>Crafting digital experiences with cutting-edge technologies. Passionate about building scalable web applications and bringing innovative ideas to life through code.</p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="profile-placeholder">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>Hello, I'm Salmon</h3>
+                    <p>A passionate full-stack developer with expertise in modern web technologies. I love creating efficient, scalable solutions that solve real-world problems.</p>
+                    <p>With a strong foundation in both frontend and backend development, I specialize in building responsive web applications using the latest technologies and best practices.</p>
+                    <p>When I'm not coding, you can find me exploring new technologies, contributing to open-source projects, or sharing knowledge with the developer community.</p>
+
+                    <div class="stats">
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="50">0</div>
+                            <div class="stat-label">Projects Completed</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="3">0</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="25">0</div>
+                            <div class="stat-label">Happy Clients</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills">
+            <div class="skills-container">
+                <h2 class="section-title">Skills Roadmap</h2>
+                <div class="roadmap">
+                    <div class="roadmap-item">
+                        <div class="skill-card" style="--progress: 95%">
+                            <div class="skill-icon">
+                                <i class="fab fa-html5"></i>
+                            </div>
+                            <h4>HTML5</h4>
+                            <div class="level">Expert Level</div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-bar"></div>
+                            </div>
+                            <p>Semantic markup, accessibility, and modern HTML5 features for building solid foundation of web applications.</p>
+                        </div>
+                        <div class="roadmap-dot"></div>
+                    </div>
+
+                    <div class="roadmap-item">
+                        <div class="skill-card" style="--progress: 90%">
+                            <div class="skill-icon">
+                                <i class="fab fa-css3-alt"></i>
+                            </div>
+                            <h4>CSS3</h4>
+                            <div class="level">Expert Level</div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-bar"></div>
+                            </div>
+                            <p>Responsive design, animations, Flexbox, Grid, and modern CSS techniques for creating beautiful interfaces.</p>
+                        </div>
+                        <div class="roadmap-dot"></div>
+                    </div>
+
+                    <div class="roadmap-item">
+                        <div class="skill-card" style="--progress: 88%">
+                            <div class="skill-icon">
+                                <i class="fab fa-js-square"></i>
+                            </div>
+                            <h4>JavaScript</h4>
+                            <div class="level">Expert Level</div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-bar"></div>
+                            </div>
+                            <p>ES6+, DOM manipulation, async programming, and modern JavaScript features for dynamic web applications.</p>
+                        </div>
+                        <div class="roadmap-dot"></div>
+                    </div>
+
+                    <div class="roadmap-item">
+                        <div class="skill-card" style="--progress: 85%">
+                            <div class="skill-icon">
+                                <i class="fab fa-react"></i>
+                            </div>
+                            <h4>React.js</h4>
+                            <div class="level">Advanced Level</div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-bar"></div>
+                            </div>
+                            <p>Component-based architecture, hooks, state management, and building scalable frontend applications.</p>
+                        </div>
+                        <div class="roadmap-dot"></div>
+                    </div>
+
+                    <div class="roadmap-item">
+                        <div class="skill-card" style="--progress: 80%">
+                            <div class="skill-icon">
+                                <i class="fab fa-node-js"></i>
+                            </div>
+                            <h4>Node.js</h4>
+                            <div class="level">Advanced Level</div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-bar"></div>
+                            </div>
+                            <p>Server-side JavaScript, REST APIs, Express.js, and building robust backend services and microservices.</p>
+                        </div>
+                        <div class="roadmap-dot"></div>
+                    </div>
+
+                    <div class="roadmap-item">
+                        <div class="skill-card" style="--progress: 75%">
+                            <div class="skill-icon">
+                                <i class="fab fa-python"></i>
+                            </div>
+                            <h4>Python</h4>
+                            <div class="level">Advanced Level</div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-bar"></div>
+                            </div>
+                            <p>Backend development, data analysis, automation scripts, and working with frameworks like Django/Flask.</p>
+                        </div>
+                        <div class="roadmap-dot"></div>
+                    </div>
+
+                    <div class="roadmap-item">
+                        <div class="skill-card" style="--progress: 82%">
+                            <div class="skill-icon">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <h4>MongoDB</h4>
+                            <div class="level">Advanced Level</div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-bar"></div>
+                            </div>
+                            <p>NoSQL database design, aggregation pipelines, indexing, and building scalable data solutions.</p>
+                        </div>
+                        <div class="roadmap-dot"></div>
+                    </div>
+
+                    <div class="roadmap-item">
+                        <div class="skill-card" style="--progress: 78%">
+                            <div class="skill-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <h4>C Programming</h4>
+                            <div class="level">Intermediate Level</div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-bar"></div>
+                            </div>
+                            <p>System programming, memory management, data structures, and algorithm implementation fundamentals.</p>
+                        </div>
+                        <div class="roadmap-dot"></div>
+                    </div>
+
+                    <div class="roadmap-item">
+                        <div class="skill-card" style="--progress: 85%">
+                            <div class="skill-icon">
+                                <i class="fab fa-figma"></i>
+                            </div>
+                            <h4>Figma UI/UX</h4>
+                            <div class="level">Advanced Level</div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-bar"></div>
+                            </div>
+                            <p>User interface design, prototyping, wireframing, and creating stunning user experiences with modern design principles.</p>
+                        </div>
+                        <div class="roadmap-dot"></div>
+                    </div>
+
+                    <div class="roadmap-item">
+                        <div class="skill-card" style="--progress: 80%">
+                            <div class="skill-icon">
+                                <i class="fas fa-project-diagram"></i>
+                            </div>
+                            <h4>Data Structures & Algorithms</h4>
+                            <div class="level">Advanced Level</div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-bar"></div>
+                            </div>
+                            <p>Problem-solving, algorithmic thinking, optimization techniques, and competitive programming skills.</p>
+                        </div>
+                        <div class="roadmap-dot"></div>
+                    </div>
+
+                    <div class="roadmap-item">
+                        <div class="skill-card" style="--progress: 75%">
+                            <div class="skill-icon">
+                                <i class="fab fa-git-alt"></i>
+                            </div>
+                            <h4>Git & GitHub</h4>
+                            <div class="level">Advanced Level</div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-bar"></div>
+                            </div>
+                            <p>Version control, collaborative development, branching strategies, and open-source contribution workflows.</p>
+                        </div>
+                        <div class="roadmap-dot"></div>
+                    </div>
+
+                    <div class="roadmap-item">
+                        <div class="skill-card" style="--progress: 72%">
+                            <div class="skill-icon">
+                                <i class="fab fa-bootstrap"></i>
+                            </div>
+                            <h4>Bootstrap & Tailwind</h4>
+                            <div class="level">Advanced Level</div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-bar"></div>
+                            </div>
+                            <p>Rapid UI development, responsive frameworks, utility-first CSS, and modern component libraries.</p>
+                        </div>
+                        <div class="roadmap-dot"></div>
+                    </div>
+
+                    <div class="roadmap-item">
+                        <div class="skill-card" style="--progress: 70%">
+                            <div class="skill-icon">
+                                <i class="fas fa-server"></i>
+                            </div>
+                            <h4>Express.js & API</h4>
+                            <div class="level">Advanced Level</div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-bar"></div>
+                            </div>
+                            <p>RESTful API development, middleware implementation, authentication, and building scalable server applications.</p>
+                        </div>
+                        <div class="roadmap-dot"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="experience">
+            <h2 class="section-title">Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2025 - Present</div>
+                        <h4 class="timeline-title">Senior Full Stack Developer</h4>
+                        <div class="timeline-company">Tech Innovations Inc.</div>
+                        <p>Leading development of scalable web applications using React, Node.js, and cloud technologies. Mentoring junior developers and implementing best practices.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2024 </div>
+                        <h4 class="timeline-title">Full Stack Developer</h4>
+                        <div class="timeline-company">Digital Solutions Ltd.</div>
+                        <p>Developed and maintained multiple client projects, focusing on responsive design and optimal user experience. Worked with diverse technology stacks.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2023</div>
+                        <h4 class="timeline-title">Frontend Developer</h4>
+                        <div class="timeline-company">StartUp Ventures</div>
+                        <p>Built responsive web interfaces and collaborated with UX/UI designers to create engaging user experiences. Specialized in React and modern CSS frameworks.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image" style="background: var(--gradient);">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <div class="project-content">
+                        <h4>Analytics Dashboard</h4>
+                        <p>A comprehensive analytics dashboard with data visualization, real-time metrics, and customizable reports for business intelligence.</p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Django</span>
+                            <span class="tag">D3.js</span>
+                            <span class="tag">Redis</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="https://github.com/Salmonnaik" target="_blank"><i class="fab fa-github"></i> Source Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image" style="background: var(--gradient-4);">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div class="project-content">
+                        <h4>Mobile App campusbuzz</h4>
+                        <p>This is a web-based platform (campus-buzz.com) focused on connecting students with global opportunities—scholarships, internships, fellowships, exchange programs, and more. It also promotes the UN’s Sustainable Development Goals (SDGs) and supports study abroad initiatives.</p>
+                        <div class="project-tags">
+                            <span class="tag">React Native</span>
+                            <span class="tag">Firebase</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">JWT</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="https://github.com/Salmonnaik" target="_blank"><i class="fab fa-github"></i> Source Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image" style="background: var(--gradient);">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="project-content">
+                        <h4>AI Chat Assistant</h4>
+                        <p>Intelligent chatbot with natural language processing, machine learning capabilities, and integration with multiple platforms.</p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">TensorFlow</span>
+                            <span class="tag">Flask</span>
+                            <span class="tag">NLP</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="https://github.com/Salmonnaik" target="_blank"><i class="fab fa-github"></i> Source Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image" style="background: var(--gradient-2);">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <div class="project-content">
+                        <h4>Social Media Platform</h4>
+                        <p>Full-featured social media platform with real-time messaging, content sharing, and advanced privacy controls.</p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">GraphQL</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">MongoDB</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="https://github.com/Salmonnaik" target="_blank"><i class="fab fa-github"></i> Source Code</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image" style="background: var(--gradient);">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <div class="project-content">
+                        <h4>E-Commerce Platform</h4>
+                        <p>A full-stack e-commerce solution with user authentication, payment integration, and admin dashboard. Built with modern technologies for optimal performance.</p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">MongoDB</span>
+                            <span class="tag">Stripe</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="https://github.com/Salmonnaik"><i class="fab fa-github"></i> Source Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image" style="background: var(--gradient-3);">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <div class="project-content">
+                        <h4>NIT AP Collage website</h4>
+                        <p>Official Website
+
+                            The primary official site is: https://www.nitap.ac.in/tnp/ It provides comprehensive information such as academic programs, notifications, contact details, portals, and more</p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Django</span>
+                            <span class="tag">D3.js</span>
+                            <span class="tag">Redis</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="https://github.com/Salmonnaik"><i class="fab fa-github"></i> Source Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="services">
+            <div class="services-container">
+                <h2 class="section-title">Services</h2>
+                <div class="services-grid">
+                    <div class="service-card" onclick="showComingSoon()">
+                        <div class="service-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h4>Web Development</h4>
+                        <p>Custom web applications built with modern technologies, responsive design, and optimal performance.</p>
+                    </div>
+                    <div class="service-card" onclick="showComingSoon()">
+                        <div class="service-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h4>Mobile Development</h4>
+                        <p>Cross-platform mobile applications using React Native and Flutter for iOS and Android platforms.</p>
+                    </div>
+                    <div class="service-card" onclick="showComingSoon()">
+                        <div class="service-icon">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <h4>Backend Development</h4>
+                        <p>Scalable server-side solutions with APIs, databases, and cloud integration for robust applications.</p>
+                    </div>
+                    <div class="service-card" onclick="showComingSoon()">
+                        <div class="service-icon">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                        <h4>UI/UX Design</h4>
+                        <p>User-centered design with modern interfaces, wireframing, and prototyping for excellent user experience.</p>
+                    </div>
+                    <div class="service-card" onclick="showComingSoon()">
+                        <div class="service-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <h4>Cloud Solutions</h4>
+                        <p>Cloud architecture, deployment, and optimization using AWS, Google Cloud, and Azure platforms.</p>
+                    </div>
+                    <div class="service-card" onclick="showComingSoon()">
+                        <div class="service-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <h4>Consulting</h4>
+                        <p>Technical consulting, code review, and architecture planning for your development projects.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="contact-container">
+                <h2 class="section-title">Let's Work Together</h2>
+                <div class="contact-content">
+                    <p>Ready to bring your ideas to life? Let's discuss your project and create something amazing together!</p>
+
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <h4>Email</h4>
+                            <p>bodasalmonnaik@gmail.com</p>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <h4>Phone</h4>
+                            <p>+91 6302166071</p>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h4>Location</h4>
+                            <p>suryapet,Telangana India</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://github.com/Salmonnaik" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/salmon-naik-boda" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <!-- Twitter -->
+                        <a href="https://x.com/BodaSalmonnaik?t=_zV5Iysyzd2LNhLhHWtbHw&s=09" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+
+
+                        <a href="https://www.instagram.com/dream_boy_salmon?igsh=MW1pMDBncnRzMm1xbw==" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+
+
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p class="footer-text">© 2025 Salmon Naik Boda. Made with <span class="footer-heart">❤️</span> and lots of coffee.</p>
+            <p style="opacity: 0.6; font-size: 0.9rem;">Designed & Developed by Salmon Naik Boda</p>
+        </div>
+    </footer>
+<script src="script.js"> </script>
+</body>
